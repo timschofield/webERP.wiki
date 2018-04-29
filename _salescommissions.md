@@ -11,18 +11,18 @@ sales person.
 # Files
 
 ## Files changed:
-SalesPeople.php
-CompanyPreferences.php
-Suppliers.php
-ConfirmDispatch_Invoice.php
-Credit_invoice.php
-includes/MiscFunctions.php
+* SalesPeople.php
+* CompanyPreferences.php
+* Suppliers.php
+* ConfirmDispatch_Invoice.php
+* Credit_invoice.php
+* includes/MiscFunctions.php
 
 ## New Files:
-sql/updates/193.php
-SalesCommissionRates.php
-SalesCommissionReports.php
-SalesCommissionStatements.php
+* sql/updates/193.php
+* SalesCommissionRates.php
+* SalesCommissionReports.php
+* SalesCommissionStatements.php
 
 # Details
 
