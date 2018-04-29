@@ -143,6 +143,7 @@ invoice or credit note is raised, then in these two scripts the
 CalculateCommission() function is called. 
 If there is commission to pay then generate an entry in the new salescommissions
 table:
+
 `CREATE TABLE salescommissions (`
   `type smallint(6) NOT NULL DEFAULT 10,`
   `transno int(11) NOT NULL DEFAULT 0,`
@@ -153,6 +154,7 @@ table:
   `KEY (salespersoncode),`
   `KEY (paid)`
 `)`
+
 Also a journal is done to debit the relevant sales commission expense account
 and to credit the sales commission accruals account. A new systype record 
 will be needed for "Sales commission accruals".
