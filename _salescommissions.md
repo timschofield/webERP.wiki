@@ -27,7 +27,7 @@ sales person.
 # Details
 
 ## CompanyPreferences.php
-Amend the file to create an extra field fir a GL code to store the sales 
+Amend the file to create an extra field for a GL code to store the sales 
 commission accruals in.
 
 ## Suppliers.php
