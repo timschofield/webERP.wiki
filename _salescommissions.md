@@ -34,7 +34,7 @@ commission accruals in.
 ## Suppliers.php
 Amend the file to add an extra field to hold the sales person code, if and 
 only if this is an account referring to a sales person.
-![Suppliers](https://www.kwamoja.org/images/Suppliers.png)
+![Suppliers](https://www.kwamoja.org/images/Suppliers1.png)
 
 ## SalesPeople.php
 Remove the commissionrate1, commissionrate2, and the breakpoint fields from 
