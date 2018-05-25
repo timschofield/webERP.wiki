@@ -19,7 +19,7 @@ sales person.
 * includes/MiscFunctions.php
 
 ## New Files:
-* sql/updates/193.php
+* sql/updates/196.php
 * SalesCommissionRates.php
 * SalesCommissionReports.php
 * SalesCommissionStatements.php
