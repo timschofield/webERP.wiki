@@ -30,9 +30,11 @@ sales person.
 Amend the file to create an extra field for a GL code to store the sales 
 commission accruals in.
 ![Company preferences](https://www.kwamoja.org/images/CompanyPreferences.png)
+
 ## Suppliers.php
 Amend the file to add an extra field to hold the sales person code, if and 
 only if this is an account referring to a sales person.
+![Suppliers](https://www.kwamoja.org/images/Suppliers.png)
 
 ## SalesPeople.php
 Remove the commissionrate1, commissionrate2, and the breakpoint fields from 
