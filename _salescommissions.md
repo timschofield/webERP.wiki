@@ -3,10 +3,12 @@
 To write a sales commission system which expands the current minimal 
 commission functionality. The system will allow for multiple breakpoints
 with varying rates, to allow for multiple commission records by stock 
-category, and currency. It will automatically create sales commission 
-accruals, provide reports of sales commissions outstanding, and
-statements for each sales person, finally creating an invoice to the
-sales person.
+category, area, length of time being a customer, and currency. It will 
+automatically create sales commission accruals, provide reports of sales 
+commissions outstanding, and statements for each sales person, finally 
+creating an invoice to the sales person. The system should be easily 
+extendible to allow different methods of commission calculation to be
+added.
 
 # Files
 
@@ -23,6 +25,7 @@ sales person.
 * SalesCommissionRates.php
 * SalesCommissionReports.php
 * SalesCommissionStatements.php
+* SalesCommissionTypes.php
 
 # Details
 
