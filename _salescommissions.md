@@ -49,9 +49,12 @@ Remove the commissionrate1, commissionrate2, and the breakpoint fields from
 the salesman table.
 Add in a field to store the general ledger expense code where the commission 
 for this sales person  will be posted.
-add in a field to define the sales period which this person receives
+Add in a field to define the sales period which this person receives
 commission on. The choices are Monthly/Quarterly/Annually though adding 
 other periods would not be hard.
+Add in a field for the commission calculation method for this sales person. The
+choices are those created in the SalesCommissionTypes.php script.
+![SalesPerson.php](https://www.kwamoja.org/images/SalesPerson.png)
 
 ## SalesCommissionRates.php
 New script to populate the table storing the commission rates and breakpoints
