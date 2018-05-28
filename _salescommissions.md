@@ -18,7 +18,6 @@ added.
 * Suppliers.php
 * ConfirmDispatch_Invoice.php
 * Credit_invoice.php
-* includes/MiscFunctions.php
 
 ## New Files:
 * sql/updates/196.php
@@ -26,6 +25,7 @@ added.
 * SalesCommissionReports.php
 * SalesCommissionStatements.php
 * SalesCommissionTypes.php
+* includes/CommissionFunctions.php
 
 # Details
 
@@ -73,8 +73,8 @@ as:
 `)`
 ![SalesCommissionRates.php](https://www.kwamoja.org/images/SalesCommissionRates.png)
 
-## includes/MiscFunctions.php
-The CalculateCommission() function will be in the includes/MiscFunctions.php
+## includes/CommissionFunctions.php
+The CalculateCommission() function will be in the includes/CommissionFunctions.php
 script so that it is accessible to both the invoicing and the credit note
 scripts.
 NB This means that the system would be able to be changed to accrue the 
