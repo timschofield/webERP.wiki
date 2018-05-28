@@ -58,17 +58,20 @@ choices are those created in the SalesCommissionTypes.php script.
 
 ## SalesCommissionRates.php
 New script to populate the table storing the commission rates and breakpoints
-for each salesperson/currency/stockcategory combination. The table is created
+for each salesperson/currency/stockcategory/area/daysactive combination. The table is created
 as:
-`CREATE TABLE salescommissionrates (`
-  `salespersoncode varchar(4) NOT NULL DEFAULT '',`
-  `categoryid char(6) NOT NUlL DEFAULT '',`
-  `startfrom double NOT NULL DEFAULT 0.0,`
-  `rate double NOT NULL DEFAULT 0.0,`
-  `currency char(3) NOT NULL DEFAULT '',`
-  `PRIMARY KEY (salespersoncode, categoryid, startfrom),`
-  `KEY (salespersoncode)`
+`CREATE TABLE `salescommissionrates` (`
+  ``salespersoncode` varchar(4) NOT NULL DEFAULT '',`
+  ``categoryid` char(6) NOT NULL DEFAULT '',`
+  ``area` char(3) NOT NULL DEFAULT '',`
+  ``startfrom` double NOT NULL DEFAULT '0',`
+  ``daysactive` int(11) NOT NULL DEFAULT '0',`
+  ``rate` double NOT NULL DEFAULT '0',`
+  ``currency` char(3) NOT NULL DEFAULT '',`
+  `PRIMARY KEY (`salespersoncode`,`categoryid`,`startfrom`),`
+  `KEY `salespersoncode` (`salespersoncode`)`
 `)`
+![SalesCommissionRates.php](https://www.kwamoja.org/images/SalesCommissionRates.png)
 
 ## includes/MiscFunctions.php
 The CalculateCommission() function will be in the includes/MiscFunctions.php
