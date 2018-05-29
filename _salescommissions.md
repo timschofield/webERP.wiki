@@ -188,6 +188,7 @@ This inquiry/report will show outstanding and/or paid commissions by sales
 person, or over all sales people by user defined periods.
 This may end up being more than one script.
 ![SalesCommissionReports.php](https://www.kwamoja.org/images/SalesCommissionReports.png)
+![SalesCommissionReports.php](https://www.kwamoja.org/images/SalesCommissionReports2.png)
 
 ## SalesCommissionStatements.php
 This will provide a statement of unpaid commission for a given salesperson 
