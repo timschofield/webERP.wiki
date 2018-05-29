@@ -79,9 +79,15 @@ script so that it is accessible to both the invoicing and the credit note
 scripts.
 NB This means that the system would be able to be changed to accrue the 
 commission on order or payment in the future if required.
-This function is the crux of the system and is designed as follows:
 
-`function CalculateCommission ($SalesPerson, `
+This function delegates the calculation of the commission to individual functions 
+for each of the calculation methods.
+
+New functions can easily be created if companies have different methods.
+
+An example is the StockCategoryCommission function:
+
+`function StockCategoryCommission ($SalesPerson, `
                               `$StockID, `
                               `$Currency, `
                               `$Value, `
@@ -181,6 +187,7 @@ to ensure we don't get masses of zero transactions.
 This inquiry/report will show outstanding and/or paid commissions by sales 
 person, or over all sales people by user defined periods.
 This may end up being more than one script.
+![SalesCommissionReports.php](https://www.kwamoja.org/images/SalesCommissionReports.png)
 
 ## SalesCommissionStatements.php
 This will provide a statement of unpaid commission for a given salesperson 
