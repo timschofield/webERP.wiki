@@ -4,8 +4,8 @@
 To improve the database upgrade system, as in this Issue (https://github.com/timschofield/webERP-svn/issues/34). The idea is to provide DBMS indepenxcent update files, with each new feature having it's own self contained file containing it's necessary updates.
 
 ## Files
-Each DBMS will have it's own file containing functions to do each of the necessary database updates. These file will be named includes/UpgradeDB_XXX.php where XXX is the DBMS, as is currently the case with the ConnectDB_XXX.php scripts.
-The functions needed in each file are as follows:
+Each DBMS will have it's own file containing functions to do each of the necessary database updates. These files will be named includes/UpgradeDB_XXX.php where XXX is the DBMS, as is currently the case with the ConnectDB_XXX.php scripts.
+The functions needed in each file are defined as follows:
 
 `function CharacterSet($Table) {}`
 
@@ -78,3 +78,18 @@ The functions needed in each file are as follows:
 `function OutputResult($Msg, $Status) {}`
 
 More functions can be added if they become needed. Each function carries out some tests on the existing database before applying the update to ensure the users database does not get corrupted by the update.
+
+The individual update files will be given sequential numbers, starting at 0.php and incrementing by one for each new file. They will be stored in their own directory - sql/updates/ - and they will be the only type of file allowed in this directory. They will take the form:
+
+`<?php`
+
+`/* Calls to the individual PHP functions will go here */`
+
+
+`UpdateDBNo(basename(__FILE__, '.php'), 'A description of this update');`
+
+`?>`
+
+The latest file number that has been processed is stored in the config table under the name "DBUpdateNumber". This is updated by the UpdateDBNo() function, which must always be the last code in the numbered update files.
+
+The update files are processed by the Z_UgradeDatabase.php script. 
