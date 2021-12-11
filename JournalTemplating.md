@@ -10,7 +10,7 @@ for the next occasion.
 * GLJournal.php
 
 ## New Files:
-* sql/updates/205.php
+* sql/updates/1.php
 * GLJournalTemplates.php
 
 # Details
@@ -33,7 +33,7 @@ database. This is in the form of a table, and the last field in the table is a
 link. Once clicked that template will load up, and the user is returned to the 
 main journal input screen, with the details of that template loaded.
 
-## sql/updates/205.php
+## sql/updates/1.php
 This contains the databse updates required for this functionality. Two new tables 
 will be created with the following specifications:
 
