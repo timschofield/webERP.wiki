@@ -19,6 +19,7 @@ for the next occasion.
 When a Journal balances, and is in a state to commit to the ledger then a new 
 button appears with the option to "Save as a template". This button is hidden 
 while the journal is still being prepared.
+
 On pressing this button a new screen is shown which contains a summary of the 
 journal, an input box for a description of the template (which must contain 
 something), and two buttons, one to save the template, and one to cancel the 
