@@ -94,5 +94,7 @@ The latest file number that has been processed is stored in the config table und
 
 The update files are processed by the Z_UgradeDatabase.php script. When a user with system administrator permissions next logs in, a check is made as to whether there are any updates in the sql/updates folder that have not been applied. If there are, then the following screen is shown:
 ![](https://github.com/timschofield/images/blob/master/DBUpgrade1.png)
-THis screen lists all the available update files that have not been applied. Clicking on the arrow by the side of the update file name toggles a view of all the updates within that file:
-![](https://github.com/timschofield/images/blob/master/DBUpgrade2.png)
+
+This screen lists all the available update files that have not been applied. Clicking on the arrow by the side of the update file name toggles a view of all the updates within that file:
+
+![Toggle updates](https://github.com/timschofield/images/blob/be71326884593fd226ced7cc83841cf190466689/DBUpgrade2.png?raw=true)
