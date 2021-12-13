@@ -92,4 +92,5 @@ The individual update files will be given sequential numbers, starting at 0.php 
 
 The latest file number that has been processed is stored in the config table under the name "DBUpdateNumber". This is updated by the UpdateDBNo() function, which must always be the last code in the numbered update files.
 
-The update files are processed by the Z_UgradeDatabase.php script. 
+The update files are processed by the Z_UgradeDatabase.php script. When a user with system administrator permissions next logs in, a check is made as to whether there are any updates in the sql/updates folder that have not been applied. If there are, then the following screen is shown:
+![](https://photos.google.com/share/AF1QipNB8gUeIaTe-fqvimDyrJW9pxO4IQa53uqEQY-EQ5hFWgpVvzCTGuUYF-5j--RdvQ/photo/AF1QipOi2nAfOVF3T6b8iiTT0hX9wxPtjnq_E4q4S8Ss?key=YVVfV3otWWNFeUpxRGwzMlBnalp0UEVDMkF0V3p3)
