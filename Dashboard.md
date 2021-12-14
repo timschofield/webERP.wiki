@@ -5,8 +5,7 @@
 The purpose of a dashboard within an ERP is to provide each user with key data (KPIs) referring to their job. This way, each user can quickly see how they are performing and take appropriate action when necessary. In order to achieve this the dashboard needs to be easily configurable, and extendable. The proposed webERP dashboard fulfils all these criteria.
 
 ## The main dashboard screen
-
-![](https://www.kwamoja.org/Manual/images/dashboard1.png)
+![](https://github.com/timschofield/images/blob/master/dashboard1.png)
 
 The main dashboard screen itself is found by clicking on the dashboard icon in the header of each webERP screen. The screen consists of two rows of the mini reports, with a maximum of 6 mini reports allowed for each user. Reports can be removed by clicking on the “X” on the right hand side of the header row for the mini report in question. New reports can be added by using the drop down list at the bottom of the screen. Each report is designed to represent one KPI.
 
@@ -194,8 +193,7 @@ echo '
 ## Installing and Configuring a mini report
 
 The final stage, is to tell webERP about the new mini report, and to configure it’s security settings, and description. This is done via the ‘Configure the Dashboard’ option on the ‘Setup’ menu.
-
-![Test](https://www.kwamoja.org/Manual/images/dashboard2.png)
+![](https://github.com/timschofield/images/blob/master/dashboard2.png)
 
 On this screen any scripts that are not currently installed are listed in the drop down section in the input section:
 
