@@ -195,7 +195,7 @@ echo '
 
 The final stage, is to tell webERP about the new mini report, and to configure it’s security settings, and description. This is done via the ‘Configure the Dashboard’ option on the ‘Setup’ menu.
 
-![](https://www.kwamoja.org/Manual/images/dashboard2.png)
+![Test](https://www.kwamoja.org/Manual/images/dashboard2.png)
 
 On this screen any scripts that are not currently installed are listed in the drop down section in the input section:
 
