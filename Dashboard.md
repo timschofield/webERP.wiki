@@ -9,7 +9,8 @@ The purpose of a dashboard within an ERP is to provide each user with key data (
 ![](https://www.kwamoja.org/Manual/images/dashboard1.png)
 
 The main dashboard screen itself is found by clicking on the dashboard icon in the header of each webERP screen. The screen consists of two rows of the mini reports, with a maximum of 6 mini reports allowed for each user. Reports can be removed by clicking on the “X” on the right hand side of the header row for the mini report in question. New reports can be added by using the drop down list at the bottom of the screen. Each report is designed to represent one KPI.
-Creating a new mini report
+
+## Creating a new mini report
 
 A few sample reports are included with webERP, but it is envisaged that companies will wish to extend the dashboard by writing their own mini reports. This only requires a small amount of knowledge regarding of SQL and HTML, and can easily be picked up.
 
@@ -18,36 +19,36 @@ To facilitate this webERP comes with a template designed to be used for creating
 The first section of the template file is as follows:
 
 		
-/**********************************************************/
-$PathPrefix = '../';
+`/**********************************************************/`
+`$PathPrefix = '../';`
 
-if (basename($_SERVER['SCRIPT_NAME']) != 'Dashboard.php') {
-	require_once ($PathPrefix . 'includes/session.php');
-	$DashBoardURL = $RootPath . '/Dashboard.php';
-}
+`if (basename($_SERVER['SCRIPT_NAME']) != 'Dashboard.php') {`
+	`require_once ($PathPrefix . 'includes/session.php');`
+	`$DashBoardURL = $RootPath . '/Dashboard.php';`
+`}`
 
-$ScriptTitle = _('Enter the script title here');
+`$ScriptTitle = _('Enter the script title here');`
 
-$SQL = "SELECT id FROM dashboard_scripts WHERE scripts='" . basename(basename(__FILE__)) . "'";
-$DashboardResult = DB_query($SQL);
-$DashboardRow = DB_fetch_array($DashboardResult);
+`$SQL = "SELECT id FROM dashboard_scripts WHERE scripts='" . basename(basename(__FILE__)) . "'";`
+`$DashboardResult = DB_query($SQL);`
+`$DashboardRow = DB_fetch_array($DashboardResult);`
 
-echo '
+`echo '`
 
-		';
-/* The section above must be left as is, apart from changing the script title.
- * Making other changes could stop the dashboard from functioning
-*/
+		`';`
+`/* The section above must be left as is, apart from changing the script title.`
+ `* Making other changes could stop the dashboard from functioning`
+`*/`
 
-All we need to do here is to change the title of the script, so change the value of $ScriptTitle to _(‘Latest goods received notes’). The next section of the template is as follows:
+`All we need to do here is to change the title of the script, so change the value of $ScriptTitle to _(‘Latest goods received notes’). The next section of the template is as follows:`
 
 		
-/**********************************************************************/
-$SQL = "";
-$DashboardResult = DB_query($SQL);
-/* Create an SQL SELECT query to produce the data you want to show
- * and store the result in $DashboardResult
-*/
+`/**********************************************************************/`
+`$SQL = "";`
+`$DashboardResult = DB_query($SQL);`
+`/* Create an SQL SELECT query to produce the data you want to show`
+ `* and store the result in $DashboardResult`
+`*/`
 
 This is where some basic knowledge of SQL is needed. We need to create a simple SELECT statement that retrieves the columns that we require. Looking at the grns table in the database we need the columns `grnno`, `deliverydate`, `itemcode`, `itemdescription`, and `qtyrecd`. The SQL statement then becomes“SELECT grnno,deliverydate,itemcode,itemdescription,qtyrecd FROM grns ORDER BY deliverydate DESC LIMIT 15”
 
@@ -190,9 +191,11 @@ echo '
 
 /* Don't forget to close off the table */
 
-Installing and Configuring a mini report
+## Installing and Configuring a mini report
 
 The final stage, is to tell webERP about the new mini report, and to configure it’s security settings, and description. This is done via the ‘Configure the Dashboard’ option on the ‘Setup’ menu.
+
+![](https://www.kwamoja.org/Manual/images/dashboard2.png)
 
 On this screen any scripts that are not currently installed are listed in the drop down section in the input section:
 
