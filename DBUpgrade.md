@@ -98,3 +98,7 @@ The update files are processed by the Z_UgradeDatabase.php script. When a user w
 This screen lists all the available update files that have not been applied. Clicking on the arrow by the side of the update file name toggles a view of all the updates within that file:
 
 ![Toggle updates](https://github.com/timschofield/images/blob/be71326884593fd226ced7cc83841cf190466689/DBUpgrade2.png?raw=true)
+
+To process the updates, the user has to just click on the button. Once thge updates are completed they will be redirected to the following screen
+
+![](https://github.com/timschofield/images/blob/master/DBUpgrade3.png)
