@@ -102,3 +102,5 @@ This screen lists all the available update files that have not been applied. Cli
 To process the updates, the user has to just click on the button. Once thge updates are completed they will be redirected to the following screen
 
 ![](https://github.com/timschofield/images/blob/master/DBUpgrade3.png)
+
+This screen gives a summary of the updates. If there were any failures, then these are listed on that page.
