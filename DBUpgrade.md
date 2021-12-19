@@ -104,3 +104,14 @@ To process the updates, the user has to just click on the button. Once the updat
 ![](https://github.com/timschofield/images/blob/master/DBUpgrade3.png)
 
 This screen gives a summary of the updates. If there were any failures, then these are listed on that page.
+
+## Migration
+
+WebERP will first check whether the database has all the updates from the previous system applied to it (ie is it at least 4.15.2). If not then it uses the old update system to bring it up to a 4.15.2 database. Then it will apply any updates since 4.15.2. This will ensure that no updates are missed in the transition.
+
+## Advantages
+
+1. The interface is more polished and professional.
+2. By using PHP files the updates become DBMS independent.
+3. By using PHP files, strings entered into the database can be translated using gettext
+4. Updates for each new feature or bug fix are isolated into one file, and so greater control of updates can be exercised.
