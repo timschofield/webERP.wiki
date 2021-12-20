@@ -55,26 +55,40 @@ To facilitate this webERP comes with a template designed to be used for creating
 The first section of the template file is as follows:
 
 		
+`<?php`
+
 `/**********************************************************/`
+
 `$PathPrefix = '../';`
 
-`if (basename($_SERVER['SCRIPT_NAME']) != 'Dashboard.php') {`
-	`require_once ($PathPrefix . 'includes/session.php');`
-	`$DashBoardURL = $RootPath . '/Dashboard.php';`
+`if (basename($_SERVER['SCRIPT_NAME']) != 'index.php') {`
+
+`	require_once ($PathPrefix . 'includes/session.php');`
+
+`	$DashBoardURL = $RootPath . '/index.php';`
+
 `}`
 
 `$ScriptTitle = _('Enter the script title here');`
 
 `$SQL = "SELECT id FROM dashboard_scripts WHERE scripts='" . basename(basename(__FILE__)) . "'";`
+
 `$DashboardResult = DB_query($SQL);`
+
 `$DashboardRow = DB_fetch_array($DashboardResult);`
 
-`echo '`
+`echo '<table class="DashboardTable">`
 
-		`';`
-`/* The section above must be left as is, apart from changing the script title.`
- `* Making other changes could stop the dashboard from functioning`
-`*/`
+`		<thead>`
+
+`			<tr>`
+
+`				<th colspan="5">`
+					`<div class="CanvasTitle">', $ScriptTitle, '`
+					`<a class="CloseButton" href="', $DashBoardURL, '?Remove=', urlencode($DashboardRow['id']), '" target="_parent" title="', _('Remove this applet from dashboard'), '" id="CloseButton" href="#">X</a>`
+					`</div>`
+				`</th>`
+			`</tr>';`
 
 `All we need to do here is to change the title of the script, so change the value of $ScriptTitle to _(‘Latest goods received notes’). The next section of the template is as follows:`
 
