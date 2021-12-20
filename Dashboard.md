@@ -9,17 +9,42 @@ The purpose of a dashboard within an ERP is to provide each user with key data (
 
 The main dashboard screen itself is found by clicking on the dashboard icon in the header of each webERP screen. The screen consists of two rows of the mini reports, with a maximum of 6 mini reports allowed for each user. Reports can be removed by clicking on the “X” on the right hand side of the header row for the mini report in question. New reports can be added by using the drop down list at the bottom of the screen. Each report is designed to represent one KPI.
 
+Each report is stored in the dashboard folder.
+
+The reports are updated dynamically, so if another uses enters a transaction on another computer, even in a different country, it would immediately show in your dashboard.
+
 ## New database tables required
 
 ### dashbard_scripts table
-`CREATE TABLE `dashboard_scripts` (`
-  ``id` int(12) NOT NULL AUTO_INCREMENT,`
-  ``scripts` varchar(78) NOT NULL,`
-  ``pagesecurity` int(11) NOT NULL DEFAULT 1,`
-  ``description` text NOT NULL,`
-  `PRIMARY KEY (`id`)`
-`)`
+`CREATE TABLE dashboard_scripts (`
 
+  `id int(12) NOT NULL AUTO_INCREMENT,`
+
+  `scripts varchar(78) NOT NULL,`
+
+  `pagesecurity int(11) NOT NULL DEFAULT 1,`
+
+  `description text NOT NULL,`
+
+  `PRIMARY KEY (id)`
+
+)`
+
+This table stores the details of each of the mini reports that are available. As can be seen below people are encouraged to add their own reports. Each report has a description, and a page security token which governs whether the user can have that report on their dashboard.
+
+### dashboard_users table
+`CREATE TABLE dashboard_users (`
+
+  `id int(10) NOT NULL AUTO_INCREMENT,`
+
+  `userid varchar(20) NOT NULL,`
+
+  `scripts varchar(255) NOT NULL,`
+
+  `PRIMARY KEY (id)`
+)`
+
+This table stores which dashboard reports each user will see on their dashboard. The users can configure their own dashboards, but they can only see preports that their security profile allows them to.
 
 ## Creating a new mini report
 
