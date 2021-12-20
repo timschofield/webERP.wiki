@@ -9,6 +9,18 @@ The purpose of a dashboard within an ERP is to provide each user with key data (
 
 The main dashboard screen itself is found by clicking on the dashboard icon in the header of each webERP screen. The screen consists of two rows of the mini reports, with a maximum of 6 mini reports allowed for each user. Reports can be removed by clicking on the “X” on the right hand side of the header row for the mini report in question. New reports can be added by using the drop down list at the bottom of the screen. Each report is designed to represent one KPI.
 
+## New database tables required
+
+### dashbard_scripts table
+`CREATE TABLE `dashboard_scripts` (`
+  ``id` int(12) NOT NULL AUTO_INCREMENT,`
+  ``scripts` varchar(78) NOT NULL,`
+  ``pagesecurity` int(11) NOT NULL DEFAULT 1,`
+  ``description` text NOT NULL,`
+  `PRIMARY KEY (`id`)`
+`)`
+
+
 ## Creating a new mini report
 
 A few sample reports are included with webERP, but it is envisaged that companies will wish to extend the dashboard by writing their own mini reports. This only requires a small amount of knowledge regarding of SQL and HTML, and can easily be picked up.
