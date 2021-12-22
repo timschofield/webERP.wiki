@@ -84,61 +84,88 @@ The first section of the template file is as follows:
 `			<tr>`
 
 `				<th colspan="5">`
-					`<div class="CanvasTitle">', $ScriptTitle, '`
-					`<a class="CloseButton" href="', $DashBoardURL, '?Remove=', urlencode($DashboardRow['id']), '" target="_parent" title="', _('Remove this applet from dashboard'), '" id="CloseButton" href="#">X</a>`
-					`</div>`
-				`</th>`
-			`</tr>';`
 
-`All we need to do here is to change the title of the script, so change the value of $ScriptTitle to _(‘Latest goods received notes’). The next section of the template is as follows:`
+`					<div class="CanvasTitle">', $ScriptTitle, '`
+
+`					<a class="CloseButton" href="', $DashBoardURL, '?Remove=', urlencode($DashboardRow['id']), '" target="_parent" title="', _('Remove this applet from dashboard'), '" id="CloseButton" href="#">X</a>`
+
+`					</div>`
+
+`				</th>`
+
+`			</tr>';`
+
+All we need to do here is to change the title of the script, so change the value of $ScriptTitle to _(‘Latest goods received notes’). The next section of the template is as follows:
 
 		
 `/**********************************************************************/`
+
 `$SQL = "";`
+
 `$DashboardResult = DB_query($SQL);`
+
 `/* Create an SQL SELECT query to produce the data you want to show`
- `* and store the result in $DashboardResult`
+
+`* and store the result in $DashboardResult`
+
 `*/`
 
-This is where some basic knowledge of SQL is needed. We need to create a simple SELECT statement that retrieves the columns that we require. Looking at the grns table in the database we need the columns `grnno`, `deliverydate`, `itemcode`, `itemdescription`, and `qtyrecd`. The SQL statement then becomes“SELECT grnno,deliverydate,itemcode,itemdescription,qtyrecd FROM grns ORDER BY deliverydate DESC LIMIT 15”
+This is where some basic knowledge of SQL is needed. We need to create a simple SELECT statement that retrieves the columns that we require. Looking at the grns table in the database we need the columns `grnno`, `deliverydate`, `itemcode`, `itemdescription`, and `qtyrecd`. The SQL statement then becomes
+
+`“SELECT grnno,deliverydate,itemcode,itemdescription,qtyrecd FROM grns ORDER BY deliverydate DESC LIMIT 15”`
 
 In other words we pull the 5 fields from table grns, sequence them by descending order of delivery date, and just retrieve the most recent 15 GRNs. This is then assigned to the $SQL variable in the script.
 
 The next part of the template is for the column headings:
 
 	
-/**********************************************************************/
-echo '
-
-
-			.................
-			.................
-			
+`/**********************************************************************/`
+		
 /* Create the table/column headings for the output that you want to show
 */
 
 Within each <th></th> pair we need to enter a header for every column. This will look something like this:
 
-	
+`echo '<tr>`
 
-;
-t;
+		`<th>Column 1</th>`
+
+		`<th>Column 2</th>`
+
+		`.................`
+
+		`.................`
+
+		`<th>Final Column</th>`
+
+	`</tr>`
+`</thead>';`
 
 The next part of the template displays the individual lines of the report:
 
-	
-/**********************************************************************/
-while ($MyRow = DB_fetch_array($DashboardResult)) {
-	echo '
+`while ($MyRow = DB_fetch_array($DashboardResult)) {`
 
+`	echo '<tr class="striped_row">`
 
-			....................
-			....................
-			';
-}
-/* Iterate through the rows of data returned by our SQL and create table
- * rows for each record
-*/
+			`<td>Text Data 1</td>`
+
+			`<td class="number">Numerical Data 2</td>`
+
+			`....................`
+
+			`....................`
+
+			`<td>Final Data</td>`
+
+		`</tr>';`
+
+`}`
+
+`/* Iterate through the rows of data returned by our SQL and create table`
+
+ `* rows for each record`
+
+`*/`
 
 Within each <td></td> pair we need to enter a variable containing the data for every column. This will look something like this:
 
