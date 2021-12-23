@@ -167,106 +167,20 @@ The next part of the template displays the individual lines of the report:
 
 `*/`
 
-Within each <td></td> pair we need to enter a variable containing the data for every column. This will look something like this:
-
-	
+Within each `<td></td>` pair we need to enter a variable containing the data for every column. This will look something like this:
 
 The final section of the template just ensures that the table gets closed properly:
 
-	
-/**********************************************************************/
-echo '
 
+`/**********************************************************************/`
 
-			
-				
-					
-', $ScriptTitle, '
-						X
-					
+`echo '</tbody>`
 
-				
-			
+	`</table>';`
 
+`/* Don't forget to close off the table */`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-	
-		Column 1
-				Column 2	Final Column
-		
-
-	
-	
-
-
-
-
-
-
-
-', _('GRN Number'), '
-	', _('Delivery Date'), '
-	', _('Item Code'), '
-	', _('Description'), '	;', _('Quantity'), '
-
-
-
-
-
-
-
-
-			Text Data 1
-				Numerical Data 2	Final Data
-		
-
-
-
-
-
-
-
-
-', $MyRow['grnno'], '
-	', $MyRow['deliverydate'], '
-	', $MyRow['itemcode'], '
-	', $MyRow['itemdescription'], '
-	', $MyRow['qtyrecd'], '
-
-
-
-
-
-
-
-
-
-
-	
-
-/* Don't forget to close off the table */
+`?>`
 
 ## Installing and Configuring a mini report
 
