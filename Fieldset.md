@@ -1,0 +1,1 @@
+Taditionally in webERP data entry screens have been formatted with HTML tables,
