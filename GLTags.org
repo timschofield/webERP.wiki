@@ -49,3 +49,13 @@ ___________________________________
 The counterindex field refers to the counterindex field in the gltrans table. So in the above table transaction 1235 only has the tag 5 attached to it, transaction 12346 has 3 tags associated with it: 114, 125 and 138, and transaction 12347 has two tags associated with it, 8 and 9.
 
 This allows for an almost unlimited number of tags to be created, and an almost unlimited number of tags to be associated with each transaction.
+
+# Updating current system
+
+We need to transfer the old tags to the current system. As there could only be one tag pre GL transactions it is simply a matter of copying over the counterindex/tagref pair from gltrans to the new gl tags table by:
+
+INSERT INTO gltags (SELECT counterindex, tag  FROM gltrans);
+
+and then removing the tag column from the gltrans table
+
+ALTER TABLE gltrans DROP COLUMN tagref; 
