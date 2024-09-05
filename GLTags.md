@@ -22,3 +22,30 @@ Secondly only one tag can be applied to each GL transaction. For example, to ext
 Getting around the first problem is simply a matter of changing the type of the tagref field in the tags table from TINYINT to INT(11). This would allow for a huge number of tags to be created. The required SQL would be 
 
 ALTER TABLE tags CHANGE COLUMN tagref tagref INT(11) NOT Null;
+
+The second issue will be solved by creating a new table:
+
+CREATE TABLE `gltags` (
+  `counterindex` INT(11) NOT NULL DEFAULT '0',
+  `tagref` INT(11) NOT NULL DEFAULT '0',
+  PRIMARY KEY (`counterindex`, `tagref`),
+  FOREIGN KEY (counterindex) REFERENCES gltrans(counterindex),
+  FOREIGN KEY (tagref) REFERENCES tags(tagref)
+);
+
+This would look something like:
+
+___________________________________
+|  counterindex   |  tagref        |
+|_________________|________________
+|    12345        |     5          |
+|    12346        |     114        |
+|    12346        |     125        |
+|    12346        |     138        |
+|    12347        |     8          |
+|    12347        |     9          |
+|_________________|________________|
+
+The counterindex field refers to the counterindex field in the gltrans table. So in the above table transaction 1235 only has the tag 5 attached to it, transaction 12346 has 3 tags associated with it: 114, 125 and 138, and transaction 12347 has two tags associated with it, 8 and 9.
+
+This allows for an almost unlimited number of tags to be created, and an almost unlimited number of tags to be associated with each transaction.
