@@ -35,16 +35,13 @@ CREATE TABLE `gltags` (
 
 This would look something like:
 
-___________________________________
 |  counterindex   |  tagref        |
-|_________________|________________
 |    12345        |     5          |
 |    12346        |     114        |
 |    12346        |     125        |
 |    12346        |     138        |
 |    12347        |     8          |
 |    12347        |     9          |
-|_________________|________________|
 
 The counterindex field refers to the counterindex field in the gltrans table. So in the above table transaction 1235 only has the tag 5 attached to it, transaction 12346 has 3 tags associated with it: 114, 125 and 138, and transaction 12347 has two tags associated with it, 8 and 9.
 
@@ -57,17 +54,13 @@ CREATE TABLE `pctags` (
 )
 
 which would look like:
-___________________________________
 |  pccashdetail   |  tag           |
-|_________________|________________
 |    276          |     5          |
 |    277          |     114        |
 |    277          |     125        |
 |    277          |     138        |
 |    278          |     8          |
 |    278          |     9          |
-|_________________|________________|
-
 
 This allows for an almost unlimited number of tags to be created, and an almost unlimited number of tags to be associated with each transaction.
 
