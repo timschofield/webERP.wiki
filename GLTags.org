@@ -62,24 +62,22 @@ ALTER TABLE gltrans DROP COLUMN tagref;
 
 * Scripts to change
 
-CustomerReceipt.php
-GLAccountCSV.php
-GLAccountInquiry.php
-GLAccountReport.php
-GLJournal.php
-GLTagProfit_Loss.php
-GLTags.php
-ImportBankTransAnalysis.php
-includes/DefineReceiptClass.php
-InternalStockRequestFulfill.php
-Payments.php
-PcAuthorizeExpenses.php
-PcClaimExpensesFromTab.php
-PcExpenses.php
-PcReportExpense.php
-PcReportTab.php
-PcTabExpensesList.php
-PcTabs.php
-StockAdjustments.php
-SuppTransGLAnalysis.php
-Z_ImportGLTransactions.php
+1. CustomerReceipt.php
+1. GLAccountCSV.php
+1. GLAccountInquiry.php
+1. GLAccountReport.php
+1. GLJournal.php
+1. GLJournalInquiry.php
+1. GLTagProfit_Loss.php
+1. GLTags.php
+1. InternalStockRequestFulfill.php
+1. Payments.php
+1. PcAuthorizeExpenses.php
+1. PcClaimExpensesFromTab.php
+1. PcExpenses.php
+1. StockAdjustments.php
+1. SuppTransGLAnalysis.php
+1. SupplierCredit.php
+1. SupplierInvoice.php
+1. includes/DefineSuppTransClass.php
+
