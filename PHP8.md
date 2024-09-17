@@ -1,0 +1,1 @@
+The latest version of PHP is PHP8, and there were many changes that webERP needed to take account of.
