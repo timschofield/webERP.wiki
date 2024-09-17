@@ -5,3 +5,5 @@
 3. [[ Sales Commision System | Commissions ]]
 4. [[ New Data Entry Screens | Fieldset ]]
 5. [[ Increase the scope of the GL tag system | GLTags ]]
+6. [[ Make webERP PHP8 compatible | PHP8 ]]
+7. [[ Replace PHPExcel with PHPSpreadsheet | Spreadsheet ]] 
