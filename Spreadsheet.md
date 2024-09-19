@@ -15,24 +15,33 @@ As well as maintaining PHP8 compatibility, PHPSpreadsheet has the facility to sa
 We currently only use PHPExcel in two scripts, PcAnalysis.php and PcTabExpensesList.php.
 
 The declaration of the object changes from
-$objPHPExcel = new PHPExcel();
+
+`$objPHPExcel = new PHPExcel();`
+
 to
-$objPHPExcel = new Spreadsheet();
+
+`$objPHPExcel = new Spreadsheet();`
 
 Setting the horizontal alignment style changes from
-$objPHPExcel->getActiveSheet()->getStyle('A:B')->getAlignment()->setHorizontal(PHPExcel_Style_Alignment::HORIZONTAL_LEFT);
+
+`$objPHPExcel->getActiveSheet()->getStyle('A:B')->getAlignment()->setHorizontal(PHPExcel_Style_Alignment::HORIZONTAL_LEFT);`
+
 to
-$objPHPExcel->getActiveSheet()->getStyle('A:B')->getAlignment()->setHorizontal(\PhpOffice\PhpSpreadsheet\Style\Alignment::HORIZONTAL_LEFT);
+
+`$objPHPExcel->getActiveSheet()->getStyle('A:B')->getAlignment()->setHorizontal(\PhpOffice\PhpSpreadsheet\Style\Alignment::HORIZONTAL_LEFT);`
 
 and creating the writer changes from
-$objWriter = PHPExcel_IOFactory::createWriter($objPHPExcel, 'Excel2007');
-$objWriter->save('php://output');
+
+`$objWriter = PHPExcel_IOFactory::createWriter($objPHPExcel, 'Excel2007');`
+`$objWriter->save('php://output');`
+
 to
-if ($_POST['Format'] == 'xlsx') {
-        $objWriter = new \PhpOffice\PhpSpreadsheet\Writer\Xlsx($objPHPExcel);
-        $objWriter->save('php://output');
-} else if ($_POST['Format'] == 'ods') {
-        $objWriter = new \PhpOffice\PhpSpreadsheet\Writer\Ods($objPHPExcel);
-        $objWriter->save('php://output');
-}
+
+`if ($_POST['Format'] == 'xlsx') {`
+        `$objWriter = new \PhpOffice\PhpSpreadsheet\Writer\Xlsx($objPHPExcel);`
+        `$objWriter->save('php://output');`
+`} else if ($_POST['Format'] == 'ods') {`
+        `$objWriter = new \PhpOffice\PhpSpreadsheet\Writer\Ods($objPHPExcel);`
+        `$objWriter->save('php://output');`
+`}`
  
