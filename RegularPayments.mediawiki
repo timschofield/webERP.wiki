@@ -23,5 +23,28 @@ We need a new table called regularpayments to store the regular payments.
    PRIMARY KEY  (`id`)
  )
 
+We also need to register the new scripts
+
+  NewScript('RegularPaymentsSetup.php', 5);
+  NewScript('RegularPaymentsProcess.php', 5);
+
+
 == New Scripts ==
 === RegularPaymentsSetup.php ===
+
+A new script that allows us to setup new regular payments
+
+[[https://github.com/timschofield/images/blob/master/RegularPaymentsSetup.png]]
+
+# Frequency: Payments can be setup to occur Daily, Weekly, Fortnightly, Monthly, Quarterly or Annually.
+# Days: The number of days after the start of the period that the payments will happen. For example if the payment happens on the 3rd of each month, this parameter would be 3.
+# First and Last Payment Dates: These are the dates when the DD or SO start and finish. You won't be prompted to make any further payments after the last date.
+# Bank Account: Select which account the payments will come out of it.
+# Currency of Payment: What currency should the payment be made in
+# GL Tag: Select any number of tags for this payment
+# Select GL Account: Choose the GL Account to post this payment against
+# GL Narrative: This narrative will appear on any GL inquiries and reports
+# Amount: The amount of the payment
+
+=== RegularPaymentsProcess.php ===
+This script shows a list of all payments that are due. Tick those that you wish to process, click on process, and all the transactions will be posted.
