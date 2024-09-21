@@ -1,8 +1,8 @@
-* Synopsis
+== Synopsis == 
 
 Most companies make regular payments out, either by standing order, or by direct debit. What is needed is a system to set up these payments, and to process them as they become due.
 
-* Database Updates
+== Database Updates == 
 
 We need a new table called regularpayments to store the regular payments.
 
@@ -22,3 +22,6 @@ We need a new table called regularpayments to store the regular payments.
    `completed` tinyint(1) NOT NULL DEFAULT 0,
    PRIMARY KEY  (`id`)
  )
+
+== New Scripts ==
+=== RegularPaymentsSetup.php ===
