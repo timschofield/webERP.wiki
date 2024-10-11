@@ -36,4 +36,4 @@ The first table holds the header details of each budget, input from the followin
 !https://github.com/timschofield/images/blob/master/CreateBudget.png!
 
 Then the second table holds individual budget amounts for each general ledger account. Input by
-!https://github.com/timschofield/images/blob/master/EnterBudget.png!
+!https://github.com/timschofield/images/blob/master/EnterBudgets.png!
