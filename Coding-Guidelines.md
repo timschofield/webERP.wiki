@@ -81,7 +81,10 @@ However, variables which could come from either a $_GET or a $_POST and/or a $_S
 PHP Functions and Keywords
 
 # All PHP keywords must be in lower case
-## Quotation Marks
+
+PHP keywords must use lower case as they appear in PHP documentation [https://www.php.net/manual/en/reserved.keywords.php](https://www.php.net/manual/en/reserved.keywords.php)
+
+# Quotation Marks
 
 Notice that single quotes (') are used in preference to double quotes (") - there is additional overhead for php in parsing data within double quotes. They should only be used where absolutely necessary and concatenation of variables is preferred to having variables inside double quotes. eg.
 
