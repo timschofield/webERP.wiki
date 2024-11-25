@@ -1,5 +1,3 @@
-
-
 This Code of Conduct covers our behaviour as members of the webERP Community, in any forum, mailing list, wiki, web site, IRC channel, public meeting or private correspondence.
 
 Be considerate. Our work will be used by other people, and we in turn will depend on the work of others. Any decision we take will affect users and colleagues, and we should take those consequences into account when making decisions. webERP has many users and contributors. Even if it's not obvious at the time, our contributions to webERP will impact the work of others. For example, changes to code, infrastructure, policy, documentation, and translations during a release may negatively impact others' work.
