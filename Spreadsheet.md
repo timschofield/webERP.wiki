@@ -14,6 +14,14 @@ As well as maintaining PHP8 compatibility, PHPSpreadsheet has the facility to sa
 
 We currently only use PHPExcel in two scripts, PcAnalysis.php and PcTabExpensesList.php.
 
+Add the lines
+
+`require_once 'vendor/autoload.php';`
+`use PhpOffice\PhpSpreadsheet\Helper\Sample;`
+`use PhpOffice\PhpSpreadsheet\IOFactory;`
+`use PhpOffice\PhpSpreadsheet\Spreadsheet;`
+`use PhpOffice\PhpSpreadsheet\Cell\Coordinate;`
+
 The declaration of the object changes from
 
 `$objPHPExcel = new PHPExcel();`
