@@ -1,4 +1,4 @@
-[[ Coding guidelines | Guidelines ]]
+[[ Coding guidelines | Coding-Guidelines ]]
 
 [[ Code of Conduct | Code ]]
 
