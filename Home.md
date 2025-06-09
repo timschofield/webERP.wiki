@@ -1,4 +1,4 @@
-[Coding-Guidelines](https://weberp.org/CodingStandards.html)
+[Coding Standards](https://weberp.org/CodingStandards.html)
 
 [[ Code of Conduct | Project-Code-of-Conduct ]]
 
