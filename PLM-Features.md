@@ -6,7 +6,7 @@ Dedicated PLM software has existed for some time and a number of PLM web apps ha
 
 ERP software supports PLM to a degree, but generally allows ambuiguity and insufficient for a business that requires rigor (such as a business manufacturing and selling product in a regulated industry).
 
-No popular open source ERP web application also provides minimal rigorous PLM. webERP can be the solution.
+No popular open source ERP web software (that I am aware of) also can be used for minimal rigorous PLM. webERP can be the solution.
 
 ### Product Lifecycle
 
