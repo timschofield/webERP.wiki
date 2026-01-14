@@ -1,6 +1,6 @@
 ## Background
 
-webERP, like most ERP systems, is largely unconcerned with the process of product life-cycle aka "Product Lifecycle Management" or by its acronym PLM. PLM is the process by which a business manages how an item changes from inception to termination (from "cradle to grave" as it were).
+webERP, like most ERP systems, is largely unconcerned with the process of product life-cycle aka PLM ("Product Lifecycle Management"). PLM is the process by which a business manages how an item changes from inception to termination (from "cradle to grave" as it were).
 
 Although dedicated PLM software has existed for some time, and ERP software has to a degree been possible to use for PLM, there is no signifant open source ERP software that includes the necessary basic features for PLM.
 
