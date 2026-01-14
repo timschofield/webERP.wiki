@@ -4,9 +4,7 @@ webERP, like most "ERP" software is more concerned with accurate financials than
 
 Dedicated PLM software has existed for some time to run locally and a number of PLM web apps have appeared recently. Examples include ["Duro"](https://duro.com) - proprietary software first available in 2018 as an MVP and recently purchased by Altium (some may be familiar with Altium's PCB design software and Octaparts parts supply chain portal), ["Dokuly"](https://github.com/Dokuly-PLM/dokuly) - proprietary software that pivoted to open source after exhausting funding in 2025, and ["PartsBox"](https://partsbox.com/) - proprietary software started specifically for electronics parts design and manufacturing. None however are capable of being used on their own for general manufacturing and sales business operations.
 
-ERP software supports PLM to a degree, but generally it allows ambuiguity and is insufficient for a business that requires rigor.
-
-No popular open source ERP web software (that I am aware of) also can be used for minimal rigorous PLM. webERP can be the solution.
+ERP software generally supports PLM to a degree, but with ambuiguity and insufficient for a business that requires rigor. No popular open source ERP web software (that I am aware of) supports a rigorous PLM and webERP can fill that gap.
 
 ### Product Lifecycle
 
