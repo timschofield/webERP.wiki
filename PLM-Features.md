@@ -31,9 +31,9 @@ Further, different types companies may have different lifecycles, such as:
 - a rental company
 - a company dealing with physical items
 
-E.g. 1. A business may add a "Superceded" state to use for identifing an item _in the process of_ being obsoleted, the item has been superceded but current stock is favored while it lasts (after which the item state will be changed to Obsolete).
+E.g. 1. A business may add a "Superceded" state to use for identifing an item _in the process of being obsoleted_;the item has been superceded but current stock is favored while it lasts (after which the item state will be changed to Obsolete).
 
-E.g. 2. A buiness may use its' own states for finished products:
+E.g. 2. A buiness may want to use its' existing states for finished products:
 
 - Setup
 - Test
@@ -43,7 +43,7 @@ E.g. 2. A buiness may use its' own states for finished products:
 - Recycle
 - Obsolete
 
-and use different states for "Components" (stockid's only used in BOM's but not sellable as independent items).
+and they may have different states for "Components" (stockid's only used in BOM's but not sellable as independent items).
 
 > sidebar - webERP includes QA features to record that a specific lot or serial number of an item met some specification (e.g. an incoming or outgoing QA procedure) and can generate a certification report attesting to it.
 
