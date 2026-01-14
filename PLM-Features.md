@@ -8,7 +8,7 @@ ERP software generally supports PLM to a degree, but with ambuiguity and insuffi
 
 ### Product Lifecycle
 
-The simplest "product lifecycle" has three states:
+The simplest "product lifecycle" for an item has three states:
 
 - **Unreleased**: the item is identified in the system with at least some information about it. At minimum, the item name and whether it represents something that is bought, manufactured or a service. However, if bought, then perhaps also supply chain specifications for COTS parts, or fabrication specifications for custom parts. If made, then perhaps also a BOM. A general rule for an unreleased part is not to purchase, manufacture, sell or otherwise transact unless the user knows better.
 
