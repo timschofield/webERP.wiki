@@ -14,7 +14,7 @@ The simplest "product lifecycle" has three states:
 
 - **Released**: there are no restrictions on the item and it can be freely purchased, manufactured or sold (or any part of the process thereof).
 
-- **Obsolete**: Per _[The Manual](https://weberp.org/Documentation.html)_, "the item is no longer used" (meaning an item that is not purchased, produced or sold for for any reason and kept in webERP for historical data consistency).
+- **Obsolete**: Per _[The Manual](https://weberp.org/Documentation.html)_, "the item is no longer used" (meaning an item  which cannot be purchased, produced or sold for any reason and maintained for historical data consistency).
 
 This is evidenced by the success of [Parts&Vendors](https://web.archive.org/web/20220330014132/http://www.trilogydesign.com/), the defacto Windows desktop and group PLM software for small businesses reigning almost 20 years from the mid-1990's to the late '20-teens (I admit I am biased having used Parts&Vendors almost daily since 2006 and will continue to use it until I can replace it with webERP). 
 
