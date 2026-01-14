@@ -2,11 +2,15 @@
 
 webERP, like most ERP systems, is largely unconcerned with the process of product life-cycle aka PLM ("Product Lifecycle Management"). PLM is the process by which a business manages how an item changes from inception to termination (from "cradle to grave" as it were).
 
-Although dedicated PLM software has existed for some time, and ERP software has to a degree been possible to use for PLM, there is no signifant open source ERP software that includes the necessary basic features for PLM.
+Dedicated PLM software has existed for some time and a number of commercial PLM web apps have appeared recently. Examples include ["Duro" ](https://duro.com), a startup with an MVP in 2018 and recently purchased by Altium (which some may be familiar with from Altium Designer PCB design software or the Octaparts parts supply chain portal), ["Dokuly"](https://github.com/Dokuly-PLM/dokuly) a startup that exhaused funding in 2025 and re-branded as an open source project, and ["PartsBox"](https://partsbox.com/) for electronics parts design and manufacturing specifically. None however are capable of being used on their own for general manufacturing and sales business operations.
 
-Commercial PLM web apps have appeared, including fwiw ["Duro" ](https://duro.com), a startup with an MVP in 2018 and recently purchased by Altium (which some may know from Altium Designer PCB design software and the Octaparts parts supply chain portal), ["Dokuly"](https://github.com/Dokuly-PLM/dokuly) a startup that exhaused funding in 2025 and re-branded as an open source project, and ["PartsBox"](https://partsbox.com/) started specifically for electronics parts design and manufacturing, but none include an ERP for managing the complete operations of a businesses.
+ERP software supports PLM to a degree, but generally allows ambuiguity and insufficient for a business that requires rigor (such as a business manufacturing and selling product in a regulated industry).
 
-At it simplest, a "product lifecycle" has three states:
+No popular open source ERP web application also provides minimal rigorous PLM and webERP could be the solution.
+
+### Product Lifecycle
+
+The simplest "product lifecycle" has three states:
 
 - **Unreleased**: the item is identified in the system with at least some information about it. At minimum, the item name and whether it represents something that is bought, manufactured or a service. However, if bought, then perhaps also supply chain specifications for COTS parts, or fabrication specifications for custom parts. If made, then perhaps also a BOM. A general rule for an unreleased part is not to purchase, manufacture, sell or otherwise transact unless the user knows better.
 
@@ -18,7 +22,7 @@ This is evidenced by the success of [Parts&Vendors](https://web.archive.org/web/
 
 > Fwiw (and as an outsider), Parts&Vendors failed due to product stagnation and not progressing beyond the Windows workgroup to a true shared access system with an SQL database. This allowed Agile to emerge as the leader for medium sized businesses (later acquired by Oracle for BIG enterprise and made unavailable to SMEs). 
 
-However, a business may wish to extend the number of states or use states already used in their business, or allow only certain state transitions. Supporting an adhoc list of lifecycle states and possible transitions would support any arbitrary change management system, for example the "ECO" (Engineering Change Order) process popularily used by many businesses each slightly different.
+However, a business may wish to extend the number of states or use states already used in their business, or allow only certain state transitions. Supporting an adhoc list of lifecycle states and allowed transitions supports any arbitrary change management system - for example the "ECO" (Engineering Change Order) process used by many businesses but each slightly different.
  
 Further, different types companies may have different lifecycles, such as:
 
@@ -39,7 +43,7 @@ E.g. 2. A buiness may use its' own states for finished products:
 - Recycle
 - Obsolete
 
-with different states for "Components" (stockid's only used in BOM's but not sellable as independent items).
+and use different states for "Components" (stockid's only used in BOM's but not sellable as independent items).
 
 > sidebar - webERP includes QA features to record that a specific lot or serial number of an item met some specification (e.g. an incoming or outgoing QA procedure) and can generate a certification report attesting to it.
 
@@ -51,13 +55,20 @@ TODO summarize feature and include UI mockup(s)
 
 TODO summarize expected database schema changes.
 
-## New or Modified Scripts
+## New and/or Modified Scripts
 
-TODO list scripts and salient features in sufficent detail for coding.
+TODO list scripts and their salient features in sufficent detail for coding to.
+
+### LifecycleState.php
+
+Manage lifecycle states and allowed transitions.
+
 
 ## Related Discussions
 
-Related webERP developer and user discussions:
+Related webERP discussions:
+
+- PLM-Lite https://github.com/timschofield/webERP/discussions/813
 
 - Propose increase size of stockmaster StockID and Description https://github.com/timschofield/webERP/discussions/812
 
