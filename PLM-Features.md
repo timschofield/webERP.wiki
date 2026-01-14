@@ -1,6 +1,10 @@
-**This page will be updated a lot for a while, for now, please refrain from making changes.**_
+## Background
 
-webERP, like most ERP systems, is largely unconcerned with product life-cycle, from inception to termination (or from "cradle to grave" as it were).
+webERP, like most ERP systems, is largely unconcerned with the process of product life-cycle aka "Product Lifecycle Management" or by its acronym PLM. PLM is the process by which a business manages how an item changes from inception to termination (from "cradle to grave" as it were).
+
+Although dedicated PLM software has existed for some time, and ERP software has to a degree been possible to use for PLM, there is no signifant open source ERP software that includes the necessary basic features for PLM.
+
+Commercial PLM web apps have appeared, including fwiw ["Duro" ](https://duro.com), a startup with an MVP in 2018 and recently purchased by Altium (which some may know from Altium Designer PCB design software and the Octaparts parts supply chain portal), ["Dokuly"](https://github.com/Dokuly-PLM/dokuly) a startup that exhaused funding in 2025 and re-branded as an open source project, and ["PartsBox"](https://partsbox.com/) started specifically for electronics parts design and manufacturing, but none include an ERP for managing the complete operations of a businesses.
 
 At it simplest, a "product lifecycle" has three states:
 
@@ -8,23 +12,24 @@ At it simplest, a "product lifecycle" has three states:
 
 - **Released**: there are no restrictions on the item and it can be freely purchased, manufactured or sold (or any part of the process thereof).
 
-- **Obsolete**: Per _[The Manual](https://weberp.org/Documentation.html)_, "the item is no longer used" (per or more specifially as "TODO_INSERT_SUMMARY HERE" as agreed to by the development team.
+- **Obsolete**: Per _[The Manual](https://weberp.org/Documentation.html)_, "the item is no longer used" (meaning an item that is not purchased, produced or sold for for any reason and kept in webERP for historical data consistency).
 
-This is the mimimum number of states requuired for PLM (Product Lifecycle Management), as evidenced by [Parts&Vendors](https://web.archive.org/web/20220330014132/http://www.trilogydesign.com/), the defacto Windows desktop and group PLM software for small businesses that reigned almost 20 years from the mid-1990's to the late 20-teens (I admit I am biased having used Parts&Vendors almost daily since 2006 and will continue to use it until I can replace it with webERP). 
+This is evidenced by the success of [Parts&Vendors](https://web.archive.org/web/20220330014132/http://www.trilogydesign.com/), the defacto Windows desktop and group PLM software for small businesses reigning almost 20 years from the mid-1990's to the late '20-teens (I admit I am biased having used Parts&Vendors almost daily since 2006 and will continue to use it until I can replace it with webERP). 
 
-However, a business may wish to add intermediary or sub-states to meet the needs of their particular product and business processes.
+> Fwiw (and as an outsider), Parts&Vendors failed due to product stagnation and not progressing beyond the Windows workgroup to a true shared access system with an SQL database. This allowed Agile to emerge as the leader for medium sized businesses (later acquired by Oracle for BIG enterprise and made unavailable to SMEs). 
 
-Also, different companies may require different lifecycle states, such as:
+However, a business may wish to extend the number of states or use states already used in their business, or allow only certain state transitions. Supporting an adhoc list of lifecycle states and possible transitions would support any arbitrary change management system, for example the "ECO" (Engineering Change Order) process popularily used by many businesses each slightly different.
+ 
+Further, different types companies may have different lifecycles, such as:
+
 - a software company releasing software
 - a holding company may have no life cycle (although some may argue not recommended)
 - a rental company
 - a company dealing with physical items
 
-E.g. 1. Add a "Superceded" state to identify stock _in the process of_ being obsoleted in favor of another part but current stock is preferred while it lasts.
+E.g. 1. A business may add a "Superceded" state to use for identifing an item _in the process of_ being obsoleted, the item has been superceded but current stock is favored while it lasts (after which the item state will be changed to Obsolete).
 
-E.g. 2. Add an arbitrary list of lifecycle states currently used by a business and potentially specifying allowed transitions. This ability supports a change management process. You may be familiar with the "ECO" (Engineering Change Order) process, which is the change management process used by many businesses.
-
-E.g. for finished products:
+E.g. 2. A buiness may use its' own states for finished products:
 
 - Setup
 - Test
@@ -34,11 +39,37 @@ E.g. for finished products:
 - Recycle
 - Obsolete
 
-with "Components" (stockid's only used in BOM's but not sellable as independent items) having different states.
-
+with different states for "Components" (stockid's only used in BOM's but not sellable as independent items).
 
 > sidebar - webERP includes QA features to record that a specific lot or serial number of an item met some specification (e.g. an incoming or outgoing QA procedure) and can generate a certification report attesting to it.
 
-> Fwiw, as an outsider, Parts&Vendors failed due to product stagnation and not progressing beyund a Windows workgroup to true shared access and SQL database. This allowed Agile to emerge as the leader for medium sized businesses (later acquired by Oracle for BIG enterprise and unavailable to SMEs). More recently there have more than a few commercial software-as-a-service PLM web apps. E.g. "Duro", a startup with an MVP in 2018 that was recently purchased by Altium (which some may know of from Altium Designer PCB design software and the Octaparts parts supply chain portal), a startup called [Dokuly](https://github.com/Dokuly-PLM/dokuly) that exhaused funding and re-branded as an open source project.  
+## Synopsis
 
-## Related discussions
+TODO summarize feature and include UI mockup(s)
+
+## Database Changes
+
+TODO summarize expected database schema changes.
+
+## New or Modified Scripts
+
+TODO list scripts and salient features in sufficent detail for coding.
+
+## Related Discussions
+
+Related webERP developer and user discussions:
+
+- Propose increase size of stockmaster StockID and Description https://github.com/timschofield/webERP/discussions/812
+
+- Z_ImportPartCodes.php fails https://github.com/timschofield/webERP/issues/741
+
+- Schema is missing an Item "Notes" field https://github.com/timschofield/webERP/issues/592
+
+- How to Import BOMs https://github.com/timschofield/webERP/discussions/591
+
+- What is purpose of Manufacturers and Brand Management? https://github.com/timschofield/webERP/discussions/668
+
+- BOM item quantity needs more decimal places for accuracy https://github.com/timschofield/webERP/issues/702
+
+- Sales Orden Items with CSV with obsolete items error https://github.com/timschofield/webERP/discussions/808
+(specifically comment https://github.com/timschofield/webERP/discussions/808#discussioncomment-15470985)
