@@ -52,9 +52,13 @@ and they may have different states for "Components" (stockid's only used in BOM'
 
 TODO summarize feature and provide images with proposed UI (e.g. screenshot mockups).
 
-### Use Cases
+### Backwards Compatibilty
 
-TODO describe specific use cases to accomodate.
+TODO summarize feature and provide images with proposed UI (e.g. screenshot mockups).
+
+### Supported Use Cases
+
+TODO describe specific use cases for users and for high-level guidance to developers.
 
 
 ## Database Changes
