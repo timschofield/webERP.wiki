@@ -47,13 +47,20 @@ and use different states for "Components" (stockid's only used in BOM's but not 
 
 > sidebar - webERP includes QA features to record that a specific lot or serial number of an item met some specification (e.g. an incoming or outgoing QA procedure) and can generate a certification report attesting to it.
 
+
 ## Synopsis
 
-TODO summarize feature and include UI mockup(s)
+TODO summarize feature and provide images with proposed UI (e.g. screenshot mockups).
+
+### Use Cases
+
+TODO describe specific use cases to accomodate.
+
 
 ## Database Changes
 
 TODO summarize expected database schema changes.
+
 
 ## New and/or Modified Scripts
 
