@@ -22,18 +22,18 @@ These three states are proven by the success of [Parts&Vendors](https://web.arch
 
 > Fwiw (and as an outsider), Parts&Vendors eventually failed by not progressing from a Windows workgroup to true shared access with an SQL database, allowing "Agile" to emerge as the leading PLM software for medium sized businesses (Agile would later be acquired by Oracle for selling to BIG enterprise and become unavailable to SMEs).
 
-However, a business may wish to extend the number of states or use states already used in their business, or allow only certain state transitions. Supporting an adhoc list of lifecycle states and allowed transitions supports any arbitrary change management system - for example the "ECO" (Engineering Change Order) process used by many businesses but each slightly different.
+However, a business may wish to extend the number of lifecycle states, use states already used in their business or allow only certain transistions between states following established business processes.
  
-Further, different types companies may have different lifecycles, such as:
+Further, different types of companies may have different lifecycle states:
 
-- a software company releasing software
-- a holding company may have no life cycle (although some may argue not recommended)
+- a software development company releasing software
+- a holding company may have no life cycle
 - a rental company
 - a company dealing with physical items
 
 E.g. 1. A business may wish to add a "Superceded" state for identifing an item _in the process of being obsoleted_ - it has been superceded by another item but current stock is favored while it lasts (after which item state will be changed to Obsolete).
 
-E.g. 2. A buiness may wish to use its' existing item states for finished products:
+E.g. 2. A buiness may wish to use existing lifecycle states for finished products:
 
 - Setup
 - Test
@@ -43,7 +43,7 @@ E.g. 2. A buiness may wish to use its' existing item states for finished product
 - Recycle
 - Obsolete
 
-and use different states for "Components" (items only used as part of an assembly but not sellable as an independent item).
+and different states for "Components" (items only used as part of an assembly but not sellable as an independent item).
 
 > sidebar - webERP includes QA features to record that a specific lot or serial number of an item met some specification (e.g. an incoming or outgoing QA procedure) and can generate a certification report attesting to it.
 
