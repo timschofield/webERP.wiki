@@ -1,0 +1,99 @@
+Strategy to find all related columns that will need to be resized:
+
+2. change size of implicit stockid foreign key columns
+
+2.1 columns named stockid same as parent
+
+Use SQL query to obtain list of constraints named "stockid".
+
+```
+SELECT
+    TABLE_NAME, 
+    COLUMN_NAME, 
+    DATA_TYPE
+FROM 
+    information_schema.COLUMNS
+WHERE 
+    COLUMN_NAME = 'stockid'
+    AND TABLE_SCHEMA = DATABASE()
+    AND TABLE_NAME != 'stockmaster';
+```
+
+```
++------------------------------+-------------+-----------+
+| TABLE_NAME                   | COLUMN_NAME | DATA_TYPE |
++------------------------------+-------------+-----------+
+| assetmanager                 | stockid     | varchar   |
+| contractbom                  | stockid     | varchar   |
+| custitem                     | stockid     | varchar   |
+| ediitemmapping               | stockid     | varchar   |
+| employees                    | stockid     | varchar   |
+| lastcostrollup               | stockid     | char      |
+| locstock                     | stockid     | varchar   |
+| loctransfercancellations     | stockid     | varchar   |
+| loctransfers                 | stockid     | varchar   |
+| mrpdemands                   | stockid     | varchar   |
+| offers                       | stockid     | varchar   |
+| orderdeliverydifferenceslog  | stockid     | varchar   |
+| pickreqdetails               | stockid     | varchar   |
+| pickserialdetails            | stockid     | varchar   |
+| pricematrix                  | stockid     | varchar   |
+| prices                       | stockid     | varchar   |
+| purchdata                    | stockid     | char      |
+| relateditems                 | stockid     | varchar   |
+| salesanalysis                | stockid     | varchar   |
+| salescatprod                 | stockid     | varchar   |
+| sellthroughsupport           | stockid     | varchar   |
+| shipmentcharges              | stockid     | varchar   |
+| stockcheckfreeze             | stockid     | varchar   |
+| stockcounts                  | stockid     | varchar   |
+| stockdescriptiontranslations | stockid     | varchar   |
+| stockitemproperties          | stockid     | varchar   |
+| stockmoves                   | stockid     | varchar   |
+| stockrequestitems            | stockid     | varchar   |
+| stockserialitems             | stockid     | varchar   |
+| stockserialmoves             | stockid     | varchar   |
+| supplierdiscounts            | stockid     | varchar   |
+| tenderitems                  | stockid     | varchar   |
+| woitems                      | stockid     | char      |
+| worequirements               | stockid     | varchar   |
+| woserialnos                  | stockid     | varchar   |
++------------------------------+-------------+-----------+
+35 rows in set (0.015 sec)
+```
+
+2.2 columns named stkcode (because stkcode was also found used as an explicit fk constraint name)
+
+Use SQL query to obtain list of constraints named "stkcode".
+
+```
+SELECT 
+    TABLE_NAME, 
+    COLUMN_NAME, 
+    DATA_TYPE
+FROM 
+    information_schema.COLUMNS
+WHERE 
+    COLUMN_NAME = 'stkcode'
+    AND TABLE_SCHEMA = DATABASE()
+    AND TABLE_NAME != 'stockmaster';
+```
+
+```
++-------------------------+-------------+-----------+
+| TABLE_NAME              | COLUMN_NAME | DATA_TYPE |
++-------------------------+-------------+-----------+
+| recurrsalesorderdetails | stkcode     | varchar   |
+| salesorderdetails       | stkcode     | varchar   |
++-------------------------+-------------+-----------+
+2 rows in set (0.015 sec)
+```
+
+2.3 review "varchar(20)" table column definitions (same as current stockid definition)
+
+
+2.4 review table columns for "code" in their
+
+
+2.5 review table columns for "id" in their name
+
