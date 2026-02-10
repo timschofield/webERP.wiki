@@ -61,6 +61,55 @@ TODO describe specific use cases for users and for high-level guidance to develo
 
 TODO summarize expected database schema changes.
 
+### 1. Increase size of stockmaster.stockid from 20 char to 64 char
+
+The stockid field is small compared to competition and user expectations.
+
+* Parts&Vendors allows 50 char
+* @pakricard OpenCart store allows 64 char
+
+Discussion: reference: https://github.com/timschofield/webERP/discussions/812
+
+### 2. Increase size of stockmaster.description from 50 char to 255 char
+
+The description field is small compared to competition and user expectations.
+
+* Parts&Vendors allows 255 char
+* @pakricard OpenCart store allows 255 char 
+
+Discussion: https://github.com/timschofield/webERP/discussions/812
+
+### 3. Add stockmaster.notes column
+
+The Notes column is for storing ad hoc notes about a stock item.
+* resolves issue 592 "Schema is missing an Item "Notes" field" https://github.com/timschofield/webERP/issues/592
+* Parts&Vendors allows "approximately 60K" char
+
+The MariaDB "text" column type allows 65K one-byte characters or less if multi-byte. However, Z_ImportStocks.php limits the total char per row in a CSV to only 4KB (TODO confirm)
+
+Discussion:
+* https://github.com/timschofield/webERP/issues/592#issuecomment-3770372715
+* https://github.com/timschofield/webERP/discussions/812#discussioncomment-15543024
+
+### 4. Add stockrefs table for storing documents related to stock items (many to many)
+
+Table stores file names (with path) or website URLs associated with a particular stock item.
+
+TODO confirm number of characters supported by Parts&Vendors.
+
+### 5. Add vendor "line card" table
+
+Table stores relationships between vendors and the OEMs (original manufactures) whose product the vendor sells.
+
+### 6, 7. Add manufacturer and manufacturer part number tables
+
+The manufacturer and manufacturer part number tables store original manufacturers and part numbers for control and reference. Purchases for a stock item are made to a vendor using a vendor part number but if needed an associated OEM manufacturer and manufacturer part number can be specified.
+
+Often the manufacturer and manufacture part number is controlled and required but the vendor is selected based on price, availability or other criteria.
+
+### 8. Add lifecycle table and lifecycle state in stockmaster table.
+
+The lifecycle table stores an arbitrary set of lifecycle states and allowable state transitions.
 
 ## New and/or Modified Scripts
 
