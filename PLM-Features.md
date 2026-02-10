@@ -99,7 +99,7 @@ TODO confirm number of characters supported by Parts&Vendors.
 
 ### 5. Add vendor "line card" table
 
-Table stores relationships between vendors and the OEMs (original manufactures) whose product the vendor sells.
+Table stores relationships between a vendor and the OEMs (original manufactures) whose product(s) are sold by the vendor.
 
 ### 6, 7. Add manufacturer and manufacturer part number tables
 
