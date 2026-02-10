@@ -22,9 +22,9 @@ These three states are proven by the success of [Parts&Vendors](https://web.arch
 
 > Fwiw (and as an outsider), Parts&Vendors eventually failed by not progressing from a Windows workgroup to true shared access with an SQL database, allowing "Agile" to emerge as the leading PLM software for medium sized businesses (Agile would later be acquired by Oracle for selling to BIG enterprise and become unavailable to SMEs).
 
-However, a business may wish to extend the number of lifecycle states, use states already used in their business or allow only certain transistions between states following established business processes.
+**However**, a business may desire to extend the number of lifecycle states or use the states already in use by their business, and allow only certain transistions between states according to desired or established business processes.
  
-Further, different types of companies may have different lifecycle states:
+Different types of companies may have different lifecycle states:
 
 - a software development company releasing software
 - a holding company may have no life cycle
