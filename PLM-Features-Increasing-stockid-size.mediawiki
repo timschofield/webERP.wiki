@@ -1,4 +1,4 @@
-Find columns related to stockmaster.stockid other than those with explicit foreign key relationships which will also need to be increased in size.
+Find columns with IMPLICIT stockmaster.stockid child foreign key columns which will also need to be increased in size.
 
 1. columns named stockid (same as parent)
 
