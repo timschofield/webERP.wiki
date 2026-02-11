@@ -50,12 +50,13 @@ and different states for "Components" (items only used as part of an assembly bu
 
 ## Synopsis
 
-TODO summarize feature and provide images with proposed UI (e.g. screenshot mockups).
-
-### Supported Use Cases
+### Use Cases
 
 TODO describe specific use cases for users and for high-level guidance to developers.
 
+### User Interface
+
+TODO summarize features and provide mockup of proposed UI.
 
 ## Database Changes
 
@@ -65,10 +66,14 @@ TODO summarize expected database schema changes.
 
 The stockid field is small compared to competition and user expectations.
 
+The stockid field is used both in both explicit child foreign key constraints, explicit grandchild foreign key constraints as well as informal foreign key constraints and possibly also stored as a value (and not used in a constraint, either explicit or implicit).
+
+Identifying all possible columns that must be re-sized is complex and discussed further here: [[Increasing stockid Size|PLM Features/Increasing stockid size]]
+
 * Parts&Vendors allows 50 char
 * @pakricard OpenCart store allows 64 char
 
-Discussion: reference: https://github.com/timschofield/webERP/discussions/812
+Discussion: https://github.com/timschofield/webERP/discussions/812
 
 **2. Increase size of stockmaster.description from 50 char to 255 char**
 
