@@ -98,9 +98,11 @@ Discussion:
 
 **4. Add stockrefs table for storing documents related to stock items (many to many)**
 
-Table stores file names (with path) or website URLs associated with a particular stock item.
+Table stores references to documents (filename and filesystem path) or website URLs related to a stock item for future reference (e.g. drawings, datasheets, product web page, etc.).
 
 TODO confirm number of characters supported by Parts&Vendors.
+
+Fyi, a future feature upgrade will be to support using a seperate DMS (e.g. [SeedDMS](https://www.seeddms.org)) when document change control and traceability is required.
 
 **5. Add vendor "line card" table**
 
