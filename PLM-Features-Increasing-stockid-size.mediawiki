@@ -1,8 +1,6 @@
-Strategy to find all related columns that will need to be resized:
+Strategy to find columns related to stockmaster.stockid that will also need to be resized:
 
-2. change size of implicit stockid foreign key columns
-
-2.1 columns named stockid same as parent
+1. columns named stockid (same as parent)
 
 Use SQL query to obtain list of constraints named "stockid".
 
@@ -62,7 +60,7 @@ WHERE
 35 rows in set (0.015 sec)
 ```
 
-2.2 columns named stkcode (because stkcode was also found used as an explicit fk constraint name)
+2. columns named stkcode (because stkcode was also found used as an explicit fk constraint name)
 
 Use SQL query to obtain list of constraints named "stkcode".
 
@@ -89,11 +87,25 @@ WHERE
 2 rows in set (0.015 sec)
 ```
 
-2.3 review "varchar(20)" table column definitions (same as current stockid definition)
+3. columns defined as "varchar(20)" (same as stockid definition)
 
+<img width="1251" height="533" alt="implicit fk varchar(20 relateditems related" src="https://github.com/user-attachments/assets/5d493b1f-3fed-442a-bdbd-d48bcb056b04" />
 
-2.4 review table columns for "code" in their
+<img width="1251" height="533" alt="implicit fk varchar(20) lastcostrollup stockact" src="https://github.com/user-attachments/assets/aa60cd63-c4cd-4945-9704-388880df05f3" />
 
+<img width="1251" height="533" alt="implicit fk varchar(20) purchorderdetails itemcode" src="https://github.com/user-attachments/assets/2c03fc00-f90e-4b77-ba77-c0213a97819c" />
 
-2.5 review table columns for "id" in their name
+<img width="1251" height="533" alt="implicit fk varchar(20) stockcategory stockact" src="https://github.com/user-attachments/assets/f45a037e-facb-4016-8e5d-c8a97fdd88fa" />
+
+<img width="685" height="1036" alt="implicit fk varchar(20) worequirements parentstockid" src="https://github.com/user-attachments/assets/815c8941-f057-48a4-bd8a-f1d5fe6e8caf" />
+
+4. columns with "code" in their name (like "stkcode")
+
+<img width="953" height="541" alt="implicit fk code grns itemcode" src="https://github.com/user-attachments/assets/0fad4b1f-4b88-4e00-8c58-5b3ed0f9865e" />
+
+<img width="959" height="451" alt="implicit fk code purchorderdetails itemcode" src="https://github.com/user-attachments/assets/3f914952-bc11-4068-af8b-1b49219bb9e1" />
+
+5. columns with "id" in their name (like "stockid")
+
+<img width="697" height="598" alt="implicit fk id edititemmapping partnerstockid" src="https://github.com/user-attachments/assets/76b13ab3-2ce8-4fa0-9232-c313a03d7e48" />
 
