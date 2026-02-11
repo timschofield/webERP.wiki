@@ -102,7 +102,7 @@ Table stores references to documents (filename and filesystem path) or website U
 
 TODO confirm number of characters supported by Parts&Vendors.
 
-Fyi, a future feature upgrade will be to support using a seperate DMS (e.g. [SeedDMS](https://www.seeddms.org)) when document change control and traceability is required.
+Fyi, a planned future feature is to support using a seperate DMS (e.g. [SeedDMS](https://www.seeddms.org)) for when formal document change control and traceability is required.
 
 **5. Add vendor "line card" table**
 
