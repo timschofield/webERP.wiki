@@ -1,8 +1,8 @@
-Strategy to find columns related to stockmaster.stockid that will also need to be resized:
+Find columns related to stockmaster.stockid other than those with explicit foreign key relationships which will also need to be increased in size.
 
 1. columns named stockid (same as parent)
 
-Use SQL query to obtain list of constraints named "stockid".
+Use SQL query to obtain columns named "stockid" and manually remove those with explicit fk constraints from the list.
 
 ```
 SELECT
@@ -22,42 +22,23 @@ WHERE
 | TABLE_NAME                   | COLUMN_NAME | DATA_TYPE |
 +------------------------------+-------------+-----------+
 | assetmanager                 | stockid     | varchar   |
-| contractbom                  | stockid     | varchar   |
-| custitem                     | stockid     | varchar   |
 | ediitemmapping               | stockid     | varchar   |
 | employees                    | stockid     | varchar   |
 | lastcostrollup               | stockid     | char      |
-| locstock                     | stockid     | varchar   |
 | loctransfercancellations     | stockid     | varchar   |
-| loctransfers                 | stockid     | varchar   |
-| mrpdemands                   | stockid     | varchar   |
-| offers                       | stockid     | varchar   |
-| orderdeliverydifferenceslog  | stockid     | varchar   |
-| pickreqdetails               | stockid     | varchar   |
 | pickserialdetails            | stockid     | varchar   |
 | pricematrix                  | stockid     | varchar   |
-| prices                       | stockid     | varchar   |
-| purchdata                    | stockid     | char      |
 | relateditems                 | stockid     | varchar   |
 | salesanalysis                | stockid     | varchar   |
-| salescatprod                 | stockid     | varchar   |
 | sellthroughsupport           | stockid     | varchar   |
 | shipmentcharges              | stockid     | varchar   |
-| stockcheckfreeze             | stockid     | varchar   |
-| stockcounts                  | stockid     | varchar   |
 | stockdescriptiontranslations | stockid     | varchar   |
-| stockitemproperties          | stockid     | varchar   |
-| stockmoves                   | stockid     | varchar   |
-| stockrequestitems            | stockid     | varchar   |
-| stockserialitems             | stockid     | varchar   |
 | stockserialmoves             | stockid     | varchar   |
 | supplierdiscounts            | stockid     | varchar   |
 | tenderitems                  | stockid     | varchar   |
-| woitems                      | stockid     | char      |
-| worequirements               | stockid     | varchar   |
 | woserialnos                  | stockid     | varchar   |
 +------------------------------+-------------+-----------+
-35 rows in set (0.015 sec)
+16 implicit foreign key columns
 ```
 
 2. columns named stkcode (because stkcode was also found used as an explicit fk constraint name)
@@ -84,7 +65,7 @@ WHERE
 | recurrsalesorderdetails | stkcode     | varchar   |
 | salesorderdetails       | stkcode     | varchar   |
 +-------------------------+-------------+-----------+
-2 rows in set (0.015 sec)
+2 rows in set
 ```
 
 3. columns defined as "varchar(20)" (same as stockid definition)
