@@ -112,9 +112,9 @@ Table stores relationships between a vendor and the OEMs (original manufactures)
 
 The manufacturer and manufacturer part number tables store original manufacturers and part numbers for control and reference. Purchases for a stock item are made to a vendor using a vendor part number but if needed an associated OEM manufacturer and manufacturer part number can be specified.
 
-A vendor may be a manufacturer, but a manufacturer is not a vendor (cannot be purchased from). If a manufacturer sells direct only a vendor is required, but if a manufacturer sells direct and also through a distributor, a vendor AND a manufacturer will be required.
+A vendor may be a manufacturer but a manufacturer is not a vendor and a manufacturer cannot be purchased from. If a manufacturer only sells direct, only a vendor must be created. However, if a manufacturer both sells direct and through a distributor, both a vendor AND a manufacturer will need to be created with a mapping from vendor/vendor-partnumber to manufacturer/manufacturer-partnumber.
 
-Often the manufacturer and manufacture part number is controlled and required but the vendor is selected based on price, availability or other criteria.
+Often an item is satisfied by a particular manufacturer and manufacture part number and the vendor the item is purchased from is determined based on price, availability or some other criteria (e.g. a strategic purchasing agreement).
 
 **8. Add lifecycle table and lifecycle state in stockmaster table**
 
