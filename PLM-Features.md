@@ -86,7 +86,7 @@ Discussion: https://github.com/timschofield/webERP/discussions/812
 
 **3. Add stockmaster.notes column**
 
-The Notes column is for storing ad hoc notes about a stock item.
+The Notes column is to store ad hoc notes about a stock item.
 * resolves issue 592 "Schema is missing an Item "Notes" field" https://github.com/timschofield/webERP/issues/592
 * Parts&Vendors allows "approximately 60K" char
 
@@ -96,7 +96,7 @@ Discussion:
 * https://github.com/timschofield/webERP/issues/592#issuecomment-3770372715
 * https://github.com/timschofield/webERP/discussions/812#discussioncomment-15543024
 
-**4. Add stockrefs table for storing documents related to stock items (many to many)**
+**4. Add stockrefs table to store links to documents or websites related to stock items (many to many)**
 
 Table stores references to documents (filename and filesystem path) or website URLs related to a stock item for future reference (e.g. drawings, datasheets, product web page, etc.).
 
