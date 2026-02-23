@@ -1,4 +1,4 @@
-A "manufacturers" table already exists for storing "brands" (used for sales reporting IIUC) and must be renamed to "brands" so that a true manufacturers table can be created.
+A "manufacturers" table already exists for storing "brands" (used for sales reporting IIUC) and must be renamed in order to create a true manufacturers table.
 
 1. Change name of "manufacturers" table to "brands"
 2. Change script name from "Manufacturers.php" to "BrandManagement.php"
