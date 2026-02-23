@@ -1,10 +1,15 @@
 A "manufacturers" table already exists for storing "brands" (used for sales reporting IIUC) and must be renamed to "brands" so that a true manufacturers table can be created.
 
-Also see:
-- Issue: Use "brand" in place of "manufacturer" https://github.com/timschofield/webERP/issues/678
-- Discussion: What is purpose of Manufacturers and Brand Management? https://github.com/timschofield/webERP/discussions/668
+1. Change name of "manufacturers" table to "brands"
+2. Change script name from "Manufacturers.php" to "BrandManagement.php"
+3. Update all references in code accordingly 
 
-Search for column names in current "manufacturers" table.
+Also see:
+- (issue) Use "brand" in place of "manufacturer" https://github.com/timschofield/webERP/issues/678
+- (discussion) What is purpose of Manufacturers and Brand Management? https://github.com/timschofield/webERP/discussions/668
+  (proposed revised script and table name https://github.com/timschofield/webERP/discussions/668#discussioncomment-15807710)
+
+To find all code references, search for each of the column names in the current "manufacturers" table.
 
 <img width="786" height="249" alt="image" src="https://github.com/user-attachments/assets/35d45e92-4a87-4aeb-8be1-44a13927a710" />
 
