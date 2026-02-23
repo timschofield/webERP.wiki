@@ -116,6 +116,12 @@ A vendor may be a manufacturer but a manufacturer is not a vendor and a manufact
 
 Often an item is satisfied by a particular manufacturer and manufacture part number and the vendor the item is purchased from is determined based on price, availability or some other criteria (e.g. a strategic purchasing agreement).
 
+A "manufacturers" table already exists for storing "brands" (used for sales reporting IIUC), which must first be renamed (to e.g. "brands") and all references in code revised accordingly. Identifying code references is complex and discussed further here: [[Renaming existing manufacturers table|PLM Features/Rename manufacturers table]]
+
+Also see:
+- Issue: Use "brand" in place of "manufacturer" https://github.com/timschofield/webERP/issues/678
+- Discussion: What is purpose of Manufacturers and Brand Management? https://github.com/timschofield/webERP/discussions/668
+
 **8. Add lifecycle table and lifecycle state in stockmaster table**
 
 The lifecycle table stores an arbitrary set of lifecycle states and allowable state transitions.
