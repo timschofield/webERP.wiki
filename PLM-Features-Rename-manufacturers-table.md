@@ -7,7 +7,7 @@ A "manufacturers" table already exists for storing "brands" (used for sales repo
 Also see:
 - (issue) Use "brand" in place of "manufacturer" https://github.com/timschofield/webERP/issues/678
 - (discussion) What is purpose of Manufacturers and Brand Management? https://github.com/timschofield/webERP/discussions/668
-  (proposed revised script and table name https://github.com/timschofield/webERP/discussions/668#discussioncomment-15807710)
+  (proposed revised script and table names https://github.com/timschofield/webERP/discussions/668#discussioncomment-15807710)
 
 To find all code references, search for each of the column names in the current "manufacturers" table.
 
