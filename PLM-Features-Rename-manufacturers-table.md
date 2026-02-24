@@ -13,7 +13,7 @@ To find all code references, search for each of the column names in the current 
 
 <img width="786" height="249" alt="image" src="https://github.com/user-attachments/assets/35d45e92-4a87-4aeb-8be1-44a13927a710" />
 
-Also there are currently no foreign key constraints or internal relationships.
+Also are foreign key constraints or internal relationships exist.
 
 <img width="1333" height="487" alt="image" src="https://github.com/user-attachments/assets/ab8ca2b3-576b-441a-8257-6e71ae6adf9f" />
 
