@@ -6,9 +6,9 @@ Dedicated PLM software has existed for many years. Many suppliers of engineering
 
 Some examples of recent web-based PLM software:
 
-* ["Duro"](https://duro.com) - a proprietary cloud MVP released in 2018 and recently purchased by Altium to augment its' electronics industry CAE software.
-* ["Dokuly"](https://github.com/Dokuly-PLM/dokuly) - initially a proprietary cloud MVP that pivoted to open source in 2025 after exhausting funding .
-* ["PartsBox"](https://partsbox.com/) - proprietary cloud software specifically for electronics industry design and manufacturing.
+* [Duro](https://duro.com) - a proprietary cloud MVP released in 2018 and recently purchased by Altium to augment its' electronics industry CAE software.
+* [Dokuly](https://github.com/Dokuly-PLM/dokuly) - initially a proprietary cloud MVP that pivoted to open source in 2025 after exhausting funding .
+* [PartsBox](https://partsbox.com/) - proprietary cloud software specifically for electronics industry design and manufacturing.
 
 ERP software is insufficient for PLM or QSM, PLM and QSM software alone are insufficient for general business operations, and QSM software is insufficient or inadequate for PLM and vice versa. A successful design and manufacturing organization relies on the three pillars of ERP, PLM and QSM together.
 
