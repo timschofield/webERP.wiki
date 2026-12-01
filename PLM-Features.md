@@ -10,7 +10,11 @@ Some examples of recent web-based PLM software:
 * [Dokuly](https://github.com/Dokuly-PLM/dokuly) - initially a proprietary cloud MVP that pivoted to open source in 2025 after exhausting funding .
 * [PartsBox](https://partsbox.com/) - proprietary cloud software specifically for electronics industry design and manufacturing.
 
+A QMS controls and managing quality documents, such as standards, procedures and work instrustions, and quality records, which demonstrate compliance with a standard, procedure or work instruction (e.g. drawings, meeting minutes, test results, OEM datasheets and compliance statements). Stand-alone QMS software exists but generally is suited for large organisations. Small organizations often reply on ad hoc strategies such as controlled network directories and general-purpose content management systems (e.g. Nextcloud, Sharepoint, Jira/Trelo and Wiki software. 
+
 ERP software is insufficient for PLM or QSM, PLM and QSM software alone are insufficient for general business operations, and QSM software is insufficient or inadequate for PLM and vice versa. A successful design and manufacturing organization relies on the three pillars of ERP, PLM and QSM together.
+
+The final general business process system is issue management. A large variety of issue management software is available. Large organizations tend to use custom or highly configurable commercial systems while small organizations tend towards either ad hoc software, such as spreadsheets or adapting software development project issue tracking software (the first issue tracking software which became readily available).
 
 ### Product Lifecycle
 
