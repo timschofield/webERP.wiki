@@ -163,4 +163,4 @@ Related webERP discussions:
 
 - Sales Orden Items with CSV with obsolete items error https://github.com/timschofield/webERP/discussions/808#discussioncomment-15470985
 
-- Work Orders for Controlled item [#744](https://github.com/timschofield/webERP/discussions/744) (albeit more within operations jurisdiction than PLM but included as still indirectly related).
+- Work Orders for Controlled item [#744](https://github.com/timschofield/webERP/discussions/744) (more within the jurisdiction of operations than Engineering/PLM but still included as indirectly related).
