@@ -147,19 +147,20 @@ Manage lifecycle states and allowed transitions.
 
 Related webERP discussions:
 
-- PLM-Lite https://github.com/timschofield/webERP/discussions/813
+- Support "lite but rigorous" PLM in webERP (aka PLM-Lite) [#813](https://github.com/timschofield/webERP/discussions/813)
 
-- Propose increase size of stockmaster StockID and Description https://github.com/timschofield/webERP/discussions/812
+- Propose increase size of stockmaster StockID and Description [#812](https://github.com/timschofield/webERP/discussions/812)
 
-- Z_ImportPartCodes.php fails https://github.com/timschofield/webERP/issues/741
+- Z_ImportPartCodes.php fails [#741](https://github.com/timschofield/webERP/issues/741)
 
-- Schema is missing an Item "Notes" field https://github.com/timschofield/webERP/issues/592
+- Schema is missing an Item "Notes" field [#592](https://github.com/timschofield/webERP/issues/592)
 
 - How to Import BOMs https://github.com/timschofield/webERP/discussions/591
 
 - What is purpose of Manufacturers and Brand Management? https://github.com/timschofield/webERP/discussions/668
 
-- BOM item quantity needs more decimal places for accuracy https://github.com/timschofield/webERP/issues/702
+- BOM item quantity needs more decimal places for accuracy [#702](https://github.com/timschofield/webERP/issues/702)
 
-- Sales Orden Items with CSV with obsolete items error https://github.com/timschofield/webERP/discussions/808
-(specifically comment https://github.com/timschofield/webERP/discussions/808#discussioncomment-15470985)
+- Sales Orden Items with CSV with obsolete items error https://github.com/timschofield/webERP/discussions/808#discussioncomment-15470985
+
+- Work Orders for Controlled item [#744](https://github.com/timschofield/webERP/discussions/744) (albeit more within operations jurisdiction than PLM but included as still indirectly related).
