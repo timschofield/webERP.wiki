@@ -14,7 +14,7 @@ A QMS controls and managing quality documents, such as standards, procedures and
 
 ERP software is insufficient for PLM or QSM, PLM and QSM software alone are insufficient for general business operations, and QSM software is insufficient or inadequate for PLM and vice versa. A successful design and manufacturing organization relies on the three pillars of ERP, PLM and QSM together.
 
-_A final general business process is issue management. A large variety of issue management software is available. Large organizations tend to use custom or highly configurable commercial systems while small organizations tend towards either ad hoc software, such as spreadsheets or adapting software development project issue tracking software (the first issue tracking software which became readily available). Preferably the issue management software is integrated with ERP and PLM software, making it simple to navigate from issue to item and then to the item quality records, vice versa and combinations thereof._
+_A final general business process is issue management. A large variety of issue management software is available. Large organizations tend to use custom or highly configurable commercial systems while small organizations tend towards either ad hoc software such as spreadsheets or adapting issue management software originally intended for software development projects (the first issue tracking software to become readily available). Preferably the issue management software is integrated with ERP and PLM software, making it simple to navigate from issue to item and then to the item quality records, vice versa and combinations thereof._
 
 ### Product Lifecycle
 
